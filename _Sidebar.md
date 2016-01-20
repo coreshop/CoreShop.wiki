@@ -9,7 +9,7 @@
     - [Taxes](Taxes)
     - [Tax Rules](Tax-Rules)
     - [Order States](Order-States)
-    - [Shipping](Shipping)
+    - [Carriers](Carriers)
     - [Objects](Objects): 
         - [Products](Objects-Products)
         - [Categories](Objects-Categories)
