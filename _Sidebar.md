@@ -20,7 +20,6 @@
      - [Tax Manager](Programming-Tax-Manager)
      - [Hooks](Programming-Hooks)
      - [Products](Programming-Products)
-         - [Dimensions](Programming-Products-Dimensions)
      - [Cart](Programming-Cart)
      - [Override Controllers](Programming-Override-Controllers)
      - [Override Classes](Programming-Override-Classes)
