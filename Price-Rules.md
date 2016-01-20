@@ -1,4 +1,3 @@
-# Price Rules
 Here you can define some discounts or gifts for carts.
 
 [[https://github.com/dpfaffenbauer/pimcore-coreshop/blob/master/docs/img/pricerule.png]]
