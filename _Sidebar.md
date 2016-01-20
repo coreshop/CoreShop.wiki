@@ -1,6 +1,6 @@
 TOC
  - [User-Documentation](User-Documentation):
-    - [Settings]
+    - [Settings](Setting)
     - Price Rules
         - Conditions
         - Actions
