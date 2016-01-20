@@ -1,0 +1,9 @@
+You can setup your own example:
+
+* Download Plugin and place it in your plugins directory
+* Open Extension Manager in Pimcore and enable/install Plugin
+* After Installation within Pimcore Extension Manager, you have to reload Pimcore
+* Now the CoreShop Icon will appear in the Menu
+* You now have to let CoreShop install itself
+* finished
+* Go To http://yourdomain/en/shop
