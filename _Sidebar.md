@@ -1,31 +1,28 @@
 TOC
  - [User-Documentation](User-Documentation):
     - [Settings](User-Documentation-Settings)
-    - Price Rules
-        - Conditions
-        - Actions
-    - Countries
-    - Zones
-    - Currencies
-    - Taxes
-    - Tax Rules
-    - Order States
-    - Shipping
-    Objects: 
-    - Products
-    - Categories
+    - [Price Rules](User-Documentation-Price-Rules)
+        - [Conditions](User-Documentation-Price-Rules-Conditions)
+        - [Actions](User-Documentation-Price-Rules-Actions)
+    - [Countries](User-Documentation-Countries)
+    - [Zones](User-Documentation-Zones)
+    - [Currencies](User-Documentation-Currencies)
+    - [Taxes](User-Documentation-Taxes)
+    - [Tax Rules](User-Documentation-Tax-Rules)
+    - [Order States](User-Documentation-Order-States)
+    - [Shipping](User-Documentation-Shipping)
+    - [Objects](User-Documentation-Objects): 
+        - [Products](User-Documentation-Objects-Products)
+        - [Categories](User-Documentation-Objects-Categories)
  
- - Programmer-Documentation:
-     - Extend Coreshop:
-         - Payment
-         - Carrier
-         - TaxManager
-         
-         - Hooks (eg. Cart)
-         - Products
-             - dimensions
-         - Cart
-             - ExtraInformations
-         
-         - Override Controllers
-         - Override Classes
+ - [Programming-Documentation](Programming-Documentation)
+     - [Payment](Programming-Documentation-Payment)
+     - [Carrier](Programming-Documentation-Carrier)
+     - [Tax Manager](Programming-Documentation-Tax-Manager)
+     - [Hooks](Programming-Documentation-Hooks)
+     - [Products](Programming-Documentation-Products)
+         - [Dimensions](Programming-Documentation-Products-Dimensions)
+     - [Cart](Programming-Documentation-Cart)
+         - [Extra Informations](Programming-Documentation-Extra-Informations)
+     - [Override Controllers](Programming-Documentation-Override-Controllers)
+     - [Override Classes](Programming-Documentation-Override-Classes)
