@@ -8,7 +8,8 @@ For example on the product-detail template file (in Demo Shop):
 <?=\CoreShop\Plugin::hook("product-detail-bottom", array("product" => $this->product))?>
 ```
 
-Current available Hooks:
+# Action Hooks
+Current available Action Hooks:
  - Cart
     - cart.preAdd
     - cart.postAdd
@@ -22,3 +23,7 @@ Current available Hooks:
     - install.post
  - Controller
     - controller.init
+
+# View Hooks
+ - product-left-column
+ - product-detail-bottom
