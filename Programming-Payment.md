@@ -12,6 +12,8 @@ CorePlugin::getEventManager()->attach("payment.getProvider", function($e) {
 
 You can take a look at the example payment Providers:
 
-[https://github.com/dpfaffenbauer/pimcore-payunity](Payunity)
-[https://github.com/dpfaffenbauer/coreshop-bankwire](Bankwire)
-[https://github.com/dpfaffenbauer/coreshop-cod](Cash on Delivery)
+[Payunity](https://github.com/dpfaffenbauer/pimcore-payunity)
+
+[Bankwire](https://github.com/dpfaffenbauer/coreshop-bankwire)
+
+[Cash on Delivery](https://github.com/dpfaffenbauer/coreshop-cod)
