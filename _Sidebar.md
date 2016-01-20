@@ -22,6 +22,5 @@
      - [Products](Programming-Products)
          - [Dimensions](Programming-Products-Dimensions)
      - [Cart](Programming-Cart)
-         - [Extra Informations](Programming-Cart-Extra-Informations)
      - [Override Controllers](Programming-Override-Controllers)
      - [Override Classes](Programming-Override-Classes)
