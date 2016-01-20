@@ -1,5 +1,3 @@
-# Settings
-
 Here you can define some default settings that apply to your shop.
 
 [[https://github.com/dpfaffenbauer/pimcore-coreshop/blob/master/docs/img/settings.png]]
