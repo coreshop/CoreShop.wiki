@@ -13,6 +13,7 @@
     - [Objects](Objects): 
         - [Products](Objects-Products)
         - [Categories](Objects-Categories)
+    - [GEO-IP] (Geo-IP)
  
  - [Programming-Documentation](Programming-Documentation)
      - [Payment](Programming-Payment)
