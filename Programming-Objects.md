@@ -29,8 +29,8 @@ For example:
         $jsonArray['layoutDefinitions']['childs'][0]['childs'][] = array(
             "fieldtype" => "panel",
             "labelWidth" => 100,
-            "name" => "Astro",
-            "title" => "Astro",
+            "name" => "MyTab",
+            "title" => "MyTab",
             "datatype" => "layout",
             "childs" => array(
                 array
