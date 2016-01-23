@@ -10,6 +10,7 @@
     - [Tax Rules](Tax-Rules)
     - [Order States](Order-States)
     - [Carriers](Carriers)
+    - [Variants](Variants)
     - [Objects](Objects): 
         - [Products](Objects-Products)
         - [Categories](Objects-Categories)
