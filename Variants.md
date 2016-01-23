@@ -1,5 +1,3 @@
-# Variants
-
 Creating variants is easy. 
 
 ### Objectbrick
