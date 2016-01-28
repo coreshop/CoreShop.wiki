@@ -17,6 +17,10 @@ Current available Action Hooks:
     - cart.postRemove
     - cart.preModify
     - cart.postModify
+ - Order State
+    - orderstate.process.post
+ - Order
+    - order.created
  - User
     - user.postAdd
  - Install
