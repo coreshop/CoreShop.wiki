@@ -27,8 +27,9 @@ Current available Action Hooks:
     - install.post
  - Controller
     - controller.init
-# Action Hooks
 
+
+# Action Hooks
  - actionHook.country
 
 You can hook into any action by returning a function in the EventManager.
