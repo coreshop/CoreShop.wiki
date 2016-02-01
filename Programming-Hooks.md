@@ -27,6 +27,18 @@ Current available Action Hooks:
     - install.post
  - Controller
     - controller.init
+ - Base
+    - country (Get Default Country if it couldn't be determined)
+
+You can hook into any action by returning a function in the EventManager.
+
+```
+Plugin::getEventManager()->attach("actionHook.country", function() {
+    return function() {
+        return Country::getById(3);
+    };
+});
+```
 
 # View Hooks
  - product-left-column
