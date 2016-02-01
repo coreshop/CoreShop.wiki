@@ -8,7 +8,7 @@ For example on the product-detail template file (in Demo Shop):
 <?=\CoreShop\Plugin::hook("product-detail-bottom", array("product" => $this->product))?>
 ```
 
-# Action Hooks
+# Controller Hooks
 Current available Action Hooks:
  - Cart
     - cart.preAdd
@@ -27,8 +27,9 @@ Current available Action Hooks:
     - install.post
  - Controller
     - controller.init
- - Base
-    - country (Get Default Country if it couldn't be determined)
+# Action Hooks
+
+ - actionHook.country
 
 You can hook into any action by returning a function in the EventManager.
 
