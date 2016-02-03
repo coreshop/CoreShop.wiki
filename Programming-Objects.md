@@ -16,6 +16,7 @@ For example:
 
         if($className == "CoreShopProduct")
         {
+            $e->stopPropagation(true);
             return $this->installClassCoreShopProduct($json);
         }
         
