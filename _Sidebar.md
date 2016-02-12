@@ -25,6 +25,7 @@
      - [Tax Manager](Programming-Tax-Manager)
      - [Hooks](Programming-Hooks)
      - [Products](Programming-Products)
+        - [Product Comparing] (Product-Comparing)
      - [Cart](Programming-Cart)
      - [Override Controllers](Programming-Override-Controllers)
      - [Override Classes](Programming-Override-Classes)
