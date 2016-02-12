@@ -20,12 +20,8 @@ namespace CoreShopTemplate\Helper;
 
 class ProductCompare {
 
-    static $language = 'en';
-
     public function compareProductParams( $e )
     {
-        self::$language = $e->getParam('language');
-
         $products = $e->getParam('products');
 
         if (empty($products))
