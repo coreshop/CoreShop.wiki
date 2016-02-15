@@ -5,7 +5,7 @@ For example, if you need to override the CartController, you can do so like:
 ```
 <?php
 
-require(CORESHOP_PATH . "/controllers/CartController.php");
+\CoreShop\Tool::loadController("Cart");
 
 class CoreShopTemplate_CartController extends CoreShop_CartController {
 
@@ -23,7 +23,7 @@ You can also override the Controller in your website. For example we would like 
 ```
 <?php
 
-require(CORESHOP_PATH . "/controllers/CartController.php");
+\CoreShop\Tool::loadController("Cart");
 
 class CartController extends CoreShop_CartController {
 
