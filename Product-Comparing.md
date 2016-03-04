@@ -16,7 +16,7 @@ To compare real values you need to add a Hook to your Theme. In your `CoreShopTe
 ```php
 
 <?php
-namespace CoreShopTemplate\Helper;
+namespace CoreShop\Helper;
 
 class ProductCompare {
 
