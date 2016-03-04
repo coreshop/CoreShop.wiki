@@ -2,7 +2,7 @@ To compare some products, the default CoreShop Theme provides already a controll
 
 **Compare Values**
 
-To compare real values you need to add a Hook to your Theme. In your `CoreShopTemplate\Controller\Action.php` add:
+To compare real values you need to add a Hook to your Theme. In your `CoreShop\Controller\Action.php` add:
 
 ```php
  \CoreShop\Plugin::getEventManager()
