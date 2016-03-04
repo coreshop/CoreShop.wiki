@@ -1,4 +1,4 @@
-CoreShop already comes with some Standard-Reports.
+CoreShop already comes with some standard reports.
 
 - [Sales](Reports-Sales)
 - [Carts](Reports-Carts)
