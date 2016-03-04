@@ -7,7 +7,7 @@ To compare real values you need to add a Hook to your Theme. In your `CoreShop\C
 ```php
  \CoreShop\Plugin::getEventManager()
        ->attach(
-          'compare.products', array( '\CoreShopTemplate\Helper\ProductCompare', 'compareProductParams' )
+          'compare.products', array( '\CoreShop\Helper\ProductCompare', 'compareProductParams' )
        );
 ```
 
