@@ -15,6 +15,13 @@
         - [Products](Objects-Products)
         - [Categories](Objects-Categories)
     - [GEO-IP] (Geo-IP)
+    - [Reports] (Reports)
+        - [Sales](Reports-Sales)
+        - [Carts](Reports-Carts)
+        - [Products](Reports-Products)
+        - [Categories](Reports-Categories)
+        - [Customers](Reports-Customers)
+        - [Available Quantities](Reports-Quantities)
  
  - [Programming-Documentation](Programming-Documentation)
      - [Getting Started] (Getting-Started)
