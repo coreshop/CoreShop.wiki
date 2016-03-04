@@ -1,0 +1,1 @@
+CoreShop already comes with some Standard-Reports.
