@@ -23,6 +23,8 @@
         - [Categories](Reports-Categories)
         - [Customers](Reports-Customers)
         - [Available Quantities](Reports-Quantities)
+        - [Carrier Distribution](Carrier-Distribution)
+        - [Payment Distribution](Payment-Distribution)
  
  - [Programming-Documentation](Programming-Documentation)
      - [Getting Started] (Getting-Started)
