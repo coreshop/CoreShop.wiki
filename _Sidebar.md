@@ -25,6 +25,9 @@
         - [Available Quantities](Reports-Quantities)
         - [Carrier Distribution](Carrier-Distribution)
         - [Payment Distribution](Payment-Distribution)
+    - [Monitoring] (Monitoring)
+        - [Empty Categories](Empty-Categories)
+        - [Disabled Products](Disabled-Products)
  
  - [Programming-Documentation](Programming-Documentation)
      - [Getting Started] (Getting-Started)
