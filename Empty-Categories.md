@@ -1,0 +1,1 @@
+![Empty Categories](https://raw.githubusercontent.com/coreshop/CoreShop/master/docs/img/monitoring/empty-categories.png)
