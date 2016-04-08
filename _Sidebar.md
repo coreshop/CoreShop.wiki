@@ -5,6 +5,7 @@
         - [Conditions](Price-Rules-Conditions)
         - [Actions](Price-Rules-Actions)
     - [Countries](Countries)
+    - [States](States)
     - [Zones](Zones)
     - [Currencies](Currencies)
     - [Taxes](Taxes)
