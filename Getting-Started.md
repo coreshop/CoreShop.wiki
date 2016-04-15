@@ -17,7 +17,5 @@ Payment providers are implemented as Pimcore Plugin. They can be installed using
 - [Cash on Delivery](https://github.com/coreshop/cashondelivery)
 - [Paypal](https://github.com/coreshop/paypal)
 - [Sofortueberweisung](https://github.com/coreshop/sofortueberweisung)
-
-
 - [Composer List](https://packagist.org/search/?tags=coreshop-payment)
 
