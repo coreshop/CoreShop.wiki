@@ -16,3 +16,4 @@ You can take a look at the example payment Providers:
 - [Bankwire](https://github.com/coreshop/bankwire)
 - [Cash on Delivery](https://github.com/coreshop/cashondelivery)
 - [Paypal](https://github.com/coreshop/paypal)
+- [Sofortueberweisung](https://github.com/coreshop/sofortueberweisung)
