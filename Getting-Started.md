@@ -8,3 +8,8 @@ You can setup your own example:
 * You now have to let CoreShop install itself
 * finished
 * Go To http://yourdomain/en/shop
+
+## Payment
+Payment providers are implemented as Pimcore Plugin. They can be installed using composer. Here you can find all available payment modules via composer
+
+[CoreShop Payment](https://packagist.org/search/?tags=coreshop-payment)
