@@ -9,6 +9,12 @@ You can setup your own example:
 * finished
 * Go To http://yourdomain/en/shop
 
+or install it via composer on an existing pimcore installation
+
+```
+composer require coreshop/core-shop dev-master
+```
+
 ## Payment
 Payment providers are implemented as Pimcore Plugin. They can be installed using composer. Here you can find all available payment modules via composer
 
