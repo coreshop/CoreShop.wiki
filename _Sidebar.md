@@ -8,6 +8,7 @@
     - [States](States)
     - [Zones](Zones)
     - [Currencies](Currencies)
+        - [Automated Exchange Rates](Automated-Exchange-Rates)
     - [Taxes](Taxes)
     - [Tax Rules](Tax-Rules)
     - [Order States](Order-States)
