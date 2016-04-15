@@ -12,4 +12,11 @@ You can setup your own example:
 ## Payment
 Payment providers are implemented as Pimcore Plugin. They can be installed using composer. Here you can find all available payment modules via composer
 
-[CoreShop Payment](https://packagist.org/search/?tags=coreshop-payment)
+- [Payunity](https://github.com/coreshop/payunity)
+- [Bankwire](https://github.com/coreshop/bankwire)
+- [Cash on Delivery](https://github.com/coreshop/cashondelivery)
+- [Paypal](https://github.com/coreshop/paypal)
+- [Sofortueberweisung](https://github.com/coreshop/sofortueberweisung)
+
+- [Composer List](https://packagist.org/search/?tags=coreshop-payment)
+
