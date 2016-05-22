@@ -11,3 +11,5 @@ To do that, you need to create your own Pimcore-Class (eg. WebsiteProduct) and i
 4. Override the static variable $pimcoreClass to your new Pimcore-Class: 'Pimcore\\Model\\Object\\WebsiteProduct'
 6. add a classmap for "CoreShop\Model\Product" to "Website\Model\Product"
 7. voila, CoreShop is now using your custom Product class.
+
+This procedure works for all CoreShop Pimcore Classes and Field-Collections.
