@@ -33,6 +33,7 @@
  
  - [Programming-Documentation](Programming-Documentation)
      - [Getting Started] (Getting-Started)
+     - [Magic Parameters] (Magic-Parameters)
      - [Objects] (Programming-Objects)
      - [Themes] (Programming-Themes)
      - [Payment](Programming-Payment)
