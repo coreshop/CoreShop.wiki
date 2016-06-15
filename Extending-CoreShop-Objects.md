@@ -9,7 +9,7 @@ If you need some extra fields in any object, you can hook into "install.class.pr
 For example:
 
 ```
-\CoreShop\Plugin::getEventManager()->attach("install.class.preCreate", array($this, "installClassPreCreate"));
+\Pimcore::getEventManager()->attach("install.class.preCreate", array($this, "installClassPreCreate"));
 ```
 
 ```
