@@ -57,6 +57,16 @@ Describes if exchange rates should be fetched automatically
 **Exchange Rate Provider**
 Describes which exchange rate provider should be used.
 
+## Shipping
+**Free Shipping starts at weight**
+Describes free shipping at weight
+
+**Free Shipping starts at Currency**
+Describes free shipping at cart value
+
+**Carrier Sort**
+Describes how the Carriers should be sorted
+
 ## Product
 **Default Image**
 Defines an default image for products if no image is available.
@@ -82,3 +92,16 @@ Prefix string for Order and Invoice numbers
 **Suffix**
 Suffix string for Orders and Invoice numbers.
 
+**WKHTMLTOPDF Parameters**
+Parameters which will be passed to WKHTMLTOPDF
+
+## Mail Settings
+**admin email-addresses to send order notification (CSV):**
+Email Addresses which will be notified on orders
+
+**admin email-addresses to send order notification (CSV):**
+Determines if order notifications should be sent
+
+## Cart
+**Activate automatic cart cleanup:**
+Activate automatic cart cleanup -> Cleans inactive and empty carts
