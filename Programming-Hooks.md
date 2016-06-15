@@ -1,13 +1,3 @@
-CoreShop uses Hooks to call Pimcore-Plugins from template files.
-
-Hooks are currently not consistently implemented.
-
-For example on the product-detail template file (in Demo Shop):
-
-```
-<?=\CoreShop\Plugin::hook("product-detail-bottom", array("product" => $this->product))?>
-```
-
 # Controller Hooks
 Current available Action Hooks:
  - Cart
@@ -35,13 +25,9 @@ Current available Action Hooks:
 You can hook into any action by returning a function in the EventManager.
 
 ```
-Plugin::getEventManager()->attach("actionHook.country", function() {
+Pimcore::getEventManager()->attach("actionHook.country", function() {
     return function() {
         return Country::getById(3);
     };
 });
 ```
-
-# View Hooks
- - product-left-column
- - product-detail-bottom
