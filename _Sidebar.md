@@ -34,7 +34,7 @@
  - [Programming-Documentation](Programming-Documentation)
      - [Getting Started] (Getting-Started)
      - [Magic Parameters] (Magic-Parameters)
-     - [Objects] (Programming-Objects)
+     - [Extending-CoreShop-Objects] (Extending-CoreShop-Objects)
      - [Themes] (Programming-Themes)
      - [Payment](Programming-Payment)
      - [Carrier](Programming-Carrier)
