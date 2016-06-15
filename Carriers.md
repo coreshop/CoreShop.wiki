@@ -1,3 +1,3 @@
 TODO
 
-[[https://github.com/dpfaffenbauer/pimcore-coreshop/blob/master/docs/img/carriers.png]]
+[[https://github.com/coreshop/CoreShop/blob/master/docs/img/carriers.png]]
