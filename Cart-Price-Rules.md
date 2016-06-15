@@ -1,6 +1,6 @@
 Here you can define some discounts or gifts for carts.
 
-[[https://github.com/dpfaffenbauer/pimcore-coreshop/blob/master/docs/img/pricerule.png]]
+[[https://github.com/coreshop/CoreShop/blob/master/docs/img/cart-pricerule.png]]
 
 Following Actions are available:
  - Free Shipping
