@@ -2,8 +2,6 @@
  - [User-Documentation](User-Documentation):
     - [Settings](Settings)
     - [Price Rules](Price-Rules)
-        - [Conditions](Price-Rules-Conditions)
-        - [Actions](Price-Rules-Actions)
     - [Countries](Countries)
     - [States](States)
     - [Zones](Zones)
