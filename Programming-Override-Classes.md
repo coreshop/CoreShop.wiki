@@ -16,6 +16,7 @@ return [
 and its implementation
 
 ```php
+//website/models/Website/Model/Country.php
 namespace Website\Model;
 
 class Country extends \CoreShop\Model\Country {
