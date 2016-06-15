@@ -5,4 +5,4 @@ To implement a custom Carrier, you need to:
 1. Implement the class CoreShop\Model\Carrier. 
 2. Create a Carrier in CoreShop and fill the "class" column in the database table "coreshop_carriers".
 
-You can find a example implementation [here](https://github.com/dpfaffenbauer/coreshop-carrier-custom)
+You can find a example implementation [here](https://github.com/coreshop/coreshop-carrier-custom)
