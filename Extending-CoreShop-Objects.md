@@ -8,11 +8,11 @@ If you need some extra fields in any object, you can hook into "install.class.pr
 
 For example:
 
-```
+```php
 \Pimcore::getEventManager()->attach("install.class.preCreate", array($this, "installClassPreCreate"));
 ```
 
-```
+```php
     public function installClassPreCreate($e)
     {
         $className = $e->getParam("className");
@@ -99,7 +99,7 @@ You can use a Custom Class for all Objects/FieldDefinitions/ObjectBricks CoreSho
 2. Let your Object-Class (FieldCollection or Objectbrick) extend from a PHP Class (eg. Website\Model\Product).
 3. Create Website\Model\Product and change the static variable $product to Website\Model\Product:
 
-```
+```php
 namespace Website\Model;
 
 class Product extends \CoreShop\Model\Product {
