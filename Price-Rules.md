@@ -1,10 +1,7 @@
 CoreShop supports 2 kinds of Price Rules:
 
-1. Cart Price Rules
-2. Product Price Rules
-
 ## Cart Price Rules
-Cart Price Rules are applied as discount on your cart.
+Cart Price Rules are applied as discount on your cart. Cart Price Rules can also be used for voucher codes.
 
 [[https://github.com/coreshop/CoreShop/blob/master/docs/img/cart-pricerule.png]]
 
