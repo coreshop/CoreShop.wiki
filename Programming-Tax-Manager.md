@@ -2,4 +2,4 @@ CoreShop implements a Taxes using Tax Rules. If you need something different for
 
 To notify CoreShop that a custom TaxManager is available, you need to hook into "tax.getTaxManager".
 
-You can find a example implementation [here](https://github.com/dpfaffenbauer/coreshop-demo-taxmanager)
+You can find a example implementation [here](https://github.com/coreshop/coreshop-demo-taxmanager)
