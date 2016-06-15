@@ -45,4 +45,3 @@
      - [Cart](Programming-Cart)
      - [Override Controllers](Programming-Override-Controllers)
      - [Override Classes](Programming-Override-Classes)
-     - [Override CoreShop Pimcore Classes eg. CoreShopProduct] (Override-CoreShop-Pimcore-Classes)
