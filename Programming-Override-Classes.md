@@ -4,8 +4,13 @@ https://www.pimcore.org/wiki/display/PIMCORE4/Class-Mappings+-+Overwrite+pimcore
 
 For Example
 
-```xml
-<CoreShop_Model_Country>\Website\Model\Country</CoreShop_Model_Country>
+```php
+//website/var/config/classmap.php
+<?php
+
+return [
+    "CoreShop\\Model\\Country" => "Website\\Model\\Country",
+];
 ```
 
 and its implementation
