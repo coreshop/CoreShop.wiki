@@ -1,6 +1,6 @@
 If you need some Extra Informations added with a Product in your Cart, you can do that by creating an ObjectBrick for your CartItem/OrderItem. This ObjectBrick needs to implement CoreShop\Model\Objectbrick\Data\AbstractData.
 
-To render some extra information in your cart/order/invoice, you need to implement the "render" method.
+To render some extra information in your cart/invoice, you need to implement the "renderCart" or "renderInvoice" method.
 
 For example, you need some personal informations for a product added to your CartItem/OrderItem:
 
@@ -104,7 +104,12 @@ Hook into "cart.preAdd", "cart.postAdd"
 ```php
 class CoreShopCartItemPersonal extends AbstractData
 {
-    public function render()
+    public function renderCart()
+    {
+        return $this->getView()->render('personal-data.php');
+    }
+
+    public function renderInvoice()
     {
         return $this->getView()->render('personal-data.php');
     }
