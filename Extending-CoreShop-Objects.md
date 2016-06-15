@@ -1,8 +1,8 @@
 CoreShop-Objects (like CoreShopProduct or CoreShopOrder) should not be changed directly within Pimcore.
 
-There are two ways of adding custom Fields:
+**There are two ways of adding custom Fields:**
 
-# Extending CoreShop Classes with a Hook
+## Extending CoreShop Classes with a Hook
 
 If you need some extra fields in any object, you can hook into "install.class.preCreate"
 
@@ -89,7 +89,7 @@ For example:
     }
 ```
 
-# Use your Custom Class (eg. CoreShopProduct)
+## Use your Custom Class (eg. CoreShopProduct)
 
 You can use a Custom Class for all Objects/FieldDefinitions/ObjectBricks CoreShop is using. Your class needs to have the same properties as eg. CoreShopProduct has, but your class will never be overwritten by the CoreShop Updater.
 
