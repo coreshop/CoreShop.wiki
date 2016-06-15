@@ -111,3 +111,5 @@ class Product extends \CoreShop\Model\Product {
     public static $pimcoreClass = 'Pimcore\\Model\\Object\\TestProduct';
 }
 ```
+
+Now, CoreShop is always using your Product class, you can now extend or overwrite it.
