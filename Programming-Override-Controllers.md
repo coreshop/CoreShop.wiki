@@ -2,8 +2,7 @@ CoreShop implements a default behavior for Checkout, Cart, User, etc. If you nee
 
 For example we would like to override the CartController. Simply create the file "website/controllers/CartController.php" with following code:
 
-```
-<?php
+```php
 
 \CoreShop\Tool::loadController("Cart");
 
