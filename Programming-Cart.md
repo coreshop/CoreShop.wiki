@@ -7,7 +7,7 @@ For example, you need some personal informations for a product added to your Car
 Hook into "cart.preAdd", "cart.postAdd"
 
 ## cart.preAdd
-```
+```php
     public function cartPreAdd($e)
     {
         $product = $e->getParam("product");
@@ -23,7 +23,7 @@ Hook into "cart.preAdd", "cart.postAdd"
 ```
 
 ## cart.postAdd
-```
+```php
     public function cartPostAdd($e)
     {
         $product = $e->getParam("product");
@@ -101,7 +101,7 @@ Hook into "cart.preAdd", "cart.postAdd"
 
 ## CoreShop\Model\Objectbrick\Data\AbstractData
 
-```
+```php
 class CoreShopCartItemPersonal extends AbstractData
 {
     public function render()
@@ -113,7 +113,7 @@ class CoreShopCartItemPersonal extends AbstractData
 
 ## View: personal-data.php
 
-```
+```php
 <div class="row">
     <div class="col-xs-12 col-sm-6">
         <span class="feature-label">
