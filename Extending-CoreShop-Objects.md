@@ -93,8 +93,10 @@ For example:
 
 You can use a Custom Class for all Objects/FieldDefinitions/ObjectBricks CoreShop is using. Your class needs to have the same properties as eg. CoreShopProduct has, but your class will never be overwritten by the CoreShop Updater.
 
-1. How you use your Product Class for CoreShop: Create your Product Class (eg. CustomProduct) and add all Fields that CoreShopProduct uses.
-2. Let your class extend from a PHP Class (eg. Website\Model\Product).
+**How you use your Product Class for CoreShop:**
+
+1. Create your Product Class (eg. CustomProduct) and add all Fields that CoreShopProduct uses
+2. Let your Object-Class (FieldCollection or Objectbrick) extend from a PHP Class (eg. Website\Model\Product).
 3. Create Website\Model\Product and change the static variable $product to Website\Model\Product:
 
 ```
