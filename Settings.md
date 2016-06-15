@@ -1,6 +1,6 @@
 Here you can define some default settings that apply to your shop.
 
-[[https://github.com/coreshop/CoreShop/blob/master/docs/img/settings.png]]
+[[https://github.com/coreshop/CoreShop/blob/master/docs/img/settings.png?v=2]]
 
 ## Debug
 **Display Debug Helper**
