@@ -1,4 +1,8 @@
-Objects should not be changed directly within Pimcore.
+CoreShop-Objects (like CoreShopProduct or CoreShopOrder) should not be changed directly within Pimcore.
+
+There are two ways of adding custom Fields:
+
+# Extending CoreShop Classes with a Hook
 
 If you need some extra fields in any object, you can hook into "install.class.preCreate"
 
@@ -83,4 +87,25 @@ For example:
 
         return \Zend_Json::encode($jsonArray);
     }
+```
+
+# Use your Custom Class (eg. CoreShopProduct)
+
+You can use a Custom Class for all Objects/FieldDefinitions/ObjectBricks CoreShop is using. Your class needs to have the same properties as eg. CoreShopProduct has, but your class will never be overwritten by the CoreShop Updater.
+
+1. How you use your Product Class for CoreShop: Create your Product Class (eg. CustomProduct) and add all Fields that CoreShopProduct uses.
+2. Let your class extend from a PHP Class (eg. Website\Model\Product).
+3. Create Website\Model\Product and change the static variable $product to Website\Model\Product:
+
+```
+namespace Website\Model;
+
+class Product extends \CoreShop\Model\Product {
+    /**
+     * Pimcore Object Class.
+     *
+     * @var string
+     */
+    public static $pimcoreClass = 'Pimcore\\Model\\Object\\TestProduct';
+}
 ```
