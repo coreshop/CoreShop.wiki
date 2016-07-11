@@ -1,5 +1,6 @@
  - [References] (References)
  - [User-Documentation](User-Documentation):
+    - [Multishop](Multishop)
     - [Settings](Settings)
     - [Price Rules](Price-Rules)
     - [Countries](Countries)
