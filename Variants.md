@@ -6,6 +6,7 @@ Creating variants is easy.
 
 > **Important**
 > Every objectbrick needs to extend `\CoreShop\Model\BrickVariant` if you want to use its elements as a variant. so add `\CoreShop\Model\BrickVariant` into the ParentClass input field.
+> Otherwise you will get an error like "Objectbrick "getSizes" needs to be a instance of \CoreShop\Model\BrickVariant" on your product detail page.
 
 ![](http://coreshop.solverat.com/VariantsAddBrick.png)
 
