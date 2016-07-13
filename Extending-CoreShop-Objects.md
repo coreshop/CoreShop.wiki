@@ -124,6 +124,7 @@ class Product extends \CoreShop\Model\Product {
 }
 ```
 
+#### For Version < 1.0.5
 ```php
 //website/var/config/classmap.php
 <?php
@@ -132,5 +133,16 @@ return [
     "CoreShop\\Model\\Product" => "Website\\Model\\Product",
 ];
 ```
+
+#### For Version >= 1.0.5
+```php
+//website/var/config/di.php
+<?php
+
+return [
+    'CoreShop\Model\Product' => DI\object('Website\Model\Product')
+];
+```
+
 
 Now, CoreShop is always using your Product class, you can now extend or overwrite it.
