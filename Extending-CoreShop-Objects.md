@@ -120,7 +120,7 @@ class Product extends \CoreShop\Model\Product {
      *
      * @var string
      */
-    public static $pimcoreClass = 'Pimcore\\Model\\Object\\TestProduct';
+    public static $pimcoreClass = 'Pimcore\\Model\\Object\\Product';
 }
 ```
 
