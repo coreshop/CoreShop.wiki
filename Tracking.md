@@ -20,22 +20,34 @@ To enable different kinds of tracker, CoreShop uses DI to configure them
 ```
 
 ###### Product View
-```\CoreShop\Tracking\TrackingManager::getInstance()->trackProductView($product)```
+```
+\CoreShop\Tracking\TrackingManager::getInstance()->trackProductView($product)
+```
 
 ###### Product Action Add
-```\CoreShop\Tracking\TrackingManager::getInstance()->trackProductActionAdd($product, $quantity)```
+```
+\CoreShop\Tracking\TrackingManager::getInstance()->trackProductActionAdd($product, $quantity)
+```
 
 ###### Product Action Remove
-```\CoreShop\Tracking\TrackingManager::getInstance()->trackProductActionRemove($product, $quantity)```
+```
+\CoreShop\Tracking\TrackingManager::getInstance()->trackProductActionRemove($product, $quantity)
+```
 
 ###### Checkout
-```\CoreShop\Tracking\TrackingManager::getInstance()->trackCheckout($cart)```
+```
+\CoreShop\Tracking\TrackingManager::getInstance()->trackCheckout($cart)
+```
 
 ###### Checkout Complete
-```\CoreShop\Tracking\TrackingManager::getInstance()->trackCheckoutComplete($order)```
+```
+\CoreShop\Tracking\TrackingManager::getInstance()->trackCheckoutComplete($order)
+```
 
 ###### Checkout Step
-```\CoreShop\Tracking\TrackingManager::getInstance()->trackCheckoutStep($step, $cart, $stepNumber, $checkoutOption)```
+```
+\CoreShop\Tracking\TrackingManager::getInstance()->trackCheckoutStep($step, $cart, $stepNumber, $checkoutOption)
+```
 
 # Usage
 #### Tracking Actions
