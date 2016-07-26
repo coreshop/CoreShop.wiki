@@ -15,37 +15,37 @@ To enable different kinds of tracker, CoreShop uses DI to configure them
 #### Actions
 
 ###### Product Impression        
-```
+```php
 \CoreShop\Tracking\TrackingManager::getInstance()->trackProductImpression($product)
 ```
 
 ###### Product View
-```
+```php
 \CoreShop\Tracking\TrackingManager::getInstance()->trackProductView($product)
 ```
 
 ###### Product Action Add
-```
+```php
 \CoreShop\Tracking\TrackingManager::getInstance()->trackProductActionAdd($product, $quantity)
 ```
 
 ###### Product Action Remove
-```
+```php
 \CoreShop\Tracking\TrackingManager::getInstance()->trackProductActionRemove($product, $quantity)
 ```
 
 ###### Checkout
-```
+```php
 \CoreShop\Tracking\TrackingManager::getInstance()->trackCheckout($cart)
 ```
 
 ###### Checkout Complete
-```
+```php
 \CoreShop\Tracking\TrackingManager::getInstance()->trackCheckoutComplete($order)
 ```
 
 ###### Checkout Step
-```
+```php
 \CoreShop\Tracking\TrackingManager::getInstance()->trackCheckoutStep($step, $cart, $stepNumber, $checkoutOption)
 ```
 
