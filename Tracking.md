@@ -15,7 +15,9 @@ To enable different kinds of tracker, CoreShop uses DI to configure them
 #### Actions
 
 ###### Product Impression        
-```\CoreShop\Tracking\TrackingManager::getInstance()->trackProductImpression($product)```
+```
+\CoreShop\Tracking\TrackingManager::getInstance()->trackProductImpression($product)
+```
 
 ###### Product View
 ```\CoreShop\Tracking\TrackingManager::getInstance()->trackProductView($product)```
