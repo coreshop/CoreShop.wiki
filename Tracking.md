@@ -53,8 +53,6 @@ To enable different kinds of tracker, CoreShop uses DI to configure them
 #### Tracking Actions
 
 ```php
-<?php
-
 \CoreShop\Tool::loadController("Product");
 
 class ProductController extends CoreShop_ProductController {
