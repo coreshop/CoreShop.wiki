@@ -52,6 +52,8 @@ To enable different kinds of tracker, CoreShop uses DI to configure them
 # Usage
 #### Tracking Actions
 
+CoreShop already calls all necessary Tracking Actions in its Controllers. Except for Cart-Add and Cart-Remove. The problem with them is, they use ajax to refresh the UI, so no View Rendering happens there. 
+
 ```php
 \CoreShop\Tool::loadController("Product");
 
