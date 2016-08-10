@@ -1,4 +1,4 @@
- - [Examples] (References)
+ - [Examples] (Examples)
  - [User-Documentation](User-Documentation):
     - [Multishop](Multishop)
     - [Settings](Settings)
