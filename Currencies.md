@@ -1,5 +1,11 @@
-Here you can define your Currencies. 
+A Currency consists of following values:
 
-If you are going to use Currency-Conversion, you need to update exchange ranges regularly.
+ - Name
+ - ISO Code
+ - Numeric ISO Code
+ - Symbol
+ - Exchange Rate: Is used to convert between different currencies
+
+If you are going to use Currency conversion, you need to update exchange ranges regularly.
 
 [[https://github.com/coreshop/CoreShop/blob/master/docs/img/currencies.png]]
