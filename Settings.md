@@ -1,107 +1,78 @@
-Here you can define some default settings that apply to your shop.
+CoreShop's Settings are divided into each "sub"-shop and some system settings.
 
-[[https://github.com/coreshop/CoreShop/blob/master/docs/img/settings.png]]
+### Shop-Settings
 
-## Debug
-**Display Debug Helper**
-Show Debug Helper in Frontend
+Shop Settings can be different for each sub-shop.
 
-## Base
+[[https://github.com/coreshop/CoreShop/blob/master/docs/img/settings-shop.png]]
 
-**Base-Currency**
-Defines your default currency.
+#### Debug
+- Display Debug Helper: Shows the debug helper on the website-frontend. The debug helper shows some interesting informations like current country or currency.
 
-**Catalog-Mode**
-With catalog-mode enabled, the cart and checkout are disabled. Products can only be viewed.
+#### Base
 
-**Guest-Checkout**
-Enables or disables guest-checkout feature
+- Base - Country: Defines your "home" country. This is also the fallback country if CoreShop can't determine the country.
+- Catalog-Mode: With catalog-mode enabled, the cart and checkout are disabled. Products can only be viewed.
+- Guest-Checkout: Enables or disables guest-checkout feature
 
-## Customer Service
-**Customer Email Document**
-Email Document used to send customer messages
+#### Customer Service
+ - Customer Email Document: Email document used to send customer messages
+ - Customer Re Email Document: Email document used to send customer reply messages
+ - Contact Email Document: Email document used to send contact messages
+ - Contact Sales: Default contact used for sales messages
+ - Contact Technology: Default contact used for technology messages
 
-**Customer Re Email Document**
-Email Document used to send customer reply messages
+#### Stock
+ - Default Stock Behaviour: Describes the default stock behaviour for products
 
-**Contact Email Document**
-Email Document used to send Contact messages
+#### Tax
+ - Validate VAT: Describes if the VAT-Number for European Countries should be validated
+ - Disable VAT for Base Country: Disable VAT-Free Shopping for Customers, with valid Vat-Number, in Base Country
+ - Taxation Address: Describes witch address is responsibly for taxation
 
-**Contact Sales**
-Default Contact used for sales messages
+#### Currency
+ - Base Currency: Describes your base countries currencies (also default currency)
 
-**Contact Technology**
-Default Contact used for technology messages
+#### Prices
+ - Prices are gross prices: Determines if entered prices in CoreShop are with or without tax included.
 
-## Stock
-**Default Stock Behaviour**
-Describes the default stock behaviour for products
+#### Shipping
+ - Free Shipping starts at weight: Describes free shipping at weight. It's also much faster using this than price-rules
+ - Free Shipping starts at Currency: Describes free shipping at cart value. It's also much faster using this than price-rules
+ - Carrier Sort: Describes how the Carriers should be sorted
 
-## Tax
-**Validate VAT**
-Describes if the VAT-Number for European Countries should be validated
+#### Product
+ - Default Image: Defines an default image for products if no image is available.
+ - Number of days as new: Defines the time of days a product is marked as new.
 
-**Disable VAT for Base Country**
-Disable VAT-Free Shopping for Customers, with valid Vat-Number, in Base Country
+#### Category
+ - Default Image: Defines an default image for categories if no image is available.
 
-**Taxation Address*
-Describes witch address is responsibly for taxation
+#### Invoice
+ - Create Invoice for Orders: Defines if invoices are going to be created on an paid order.
+ - Prefix: Prefix string for Order and Invoice numbers
+ - Suffix: Suffix string for Orders and Invoice numbers.
+ - WKHTMLTOPDF Parameters: Parameters which will be passed to WKHTMLTOPDF
 
-## Currency
-**Base Currency**
-Describes your base countries currencies (also default currency)
+#### Mail Settings
+ - admin email-addresses to send order notification (CSV): Email addresses which will be notified on new orders
+ - Send OrderStates as BCC to admin email-addresses: Determines if order-state emails should also be sent to admin-emails
 
-**Automatic Exchange Rates**
-Describes if exchange rates should be fetched automatically
+#### Cart
+ - Activate automatic cart cleanup: Activate automatic cart cleanup -> cleans inactive and empty carts
 
-**Exchange Rate Provider**
-Describes which exchange rate provider should be used.
+### System - Settings
 
-## Shipping
-**Free Shipping starts at weight**
-Describes free shipping at weight
+System Settings are defined one time for all shops.
 
-**Free Shipping starts at Currency**
-Describes free shipping at cart value
+[[https://github.com/coreshop/CoreShop/blob/master/docs/img/settings-system.png]]
 
-**Carrier Sort**
-Describes how the Carriers should be sorted
+#### Multishop
+ - Multishop enabled: Enable CoreShop's multishop feature and allow multiple shops
 
-## Product
-**Default Image**
-Defines an default image for products if no image is available.
+#### System Settings
+ - Send Usagelog to CoreShop: Sends an anonymous usagelog to CoreShop Developer
 
-**Number of days as new**
-Defines the time of days a product is marked as new.
-
-## Category
-**Default Image**
-Defines an default image for categories if no image is available.
-
-## Template
-**Template Name**
-Defines the loaded Template.
-
-## Invoice
-**Create Invoice for Orders**
-Defines if invoices are going to be created on an paid order.
-
-**Prefix**
-Prefix string for Order and Invoice numbers
-
-**Suffix**
-Suffix string for Orders and Invoice numbers.
-
-**WKHTMLTOPDF Parameters**
-Parameters which will be passed to WKHTMLTOPDF
-
-## Mail Settings
-**admin email-addresses to send order notification (CSV):**
-Email Addresses which will be notified on orders
-
-**admin email-addresses to send order notification (CSV):**
-Determines if order notifications should be sent
-
-## Cart
-**Activate automatic cart cleanup:**
-Activate automatic cart cleanup -> Cleans inactive and empty carts
+#### Currency
+ - Automatic Exchange Rates: Describes if exchange rates should be fetched automatically
+ - Exchange Rate Provider: Describes which exchange rate provider should be used.
