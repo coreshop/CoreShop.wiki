@@ -33,6 +33,7 @@
  
  - [Programming-Documentation](Programming-Documentation)
      - [Getting Started] (Getting-Started)
+     - [Pimcore] (Pimcore)
      - [Magic Parameters] (Magic-Parameters)
      - [Extending-CoreShop-Objects] (Extending-CoreShop-Objects)
      - [Themes] (Programming-Themes)
