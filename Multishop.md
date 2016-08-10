@@ -9,3 +9,5 @@ CoreShop Multishop System depends on Pimcores Multi-Site System. To get started 
 ## Configure CoreShop Multi-Shop
 
 After activating Multi-Shop and reloading Pimcore, a new Menu-Item appears in the CoreShop Menu called "Shops". Here are all of your shops configured, including your Default (Main-Domain) Shop. To create a new Shop, click on "Add", give it a Name. Now you need to configure your Mulit-Site and voila, you are ready to go with multishops.
+
+[[https://github.com/coreshop/CoreShop/blob/master/docs/img/multishop.png]]
