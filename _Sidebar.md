@@ -30,7 +30,6 @@
         - [Empty Categories](Empty-Categories)
         - [Disabled Products](Disabled-Products)
         - [Out of Stock Products](Out-of-Stock-Products)
-    - [Tracking] (Tracking)
  
  - [Programming-Documentation](Programming-Documentation)
      - [Getting Started] (Getting-Started)
@@ -46,3 +45,4 @@
      - [Cart](Programming-Cart)
      - [Override Controllers](Programming-Override-Controllers)
      - [Override Classes](Programming-Override-Classes)
+     - [Tracking] (Tracking)
