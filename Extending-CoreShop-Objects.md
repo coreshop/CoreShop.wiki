@@ -89,24 +89,24 @@ For example:
     }
 ```
 
-## Use your Custom Class (eg. CoreShopProduct)
+## Use your Custom Class
 
-You can use a Custom Class for all Objects/FieldDefinitions/ObjectBricks CoreShop is using. Your class needs to have the same properties as eg. CoreShopProduct has, but your class will never be overwritten by the CoreShop Updater.
+You can use a Custom Class for all Objects/FieldCollections/ObjectBricks CoreShop is using. Your class needs to have the same properties as eg. CoreShopProduct has, but your class will never be overwritten by the CoreShop Updater.
 
 **How you use your Product Class for CoreShop:**
 
 As example we take the Product Class.
 
-To do that, you need to create your own Pimcore-Class (eg. WebsiteProduct) and import CoreShops-Product Class Definition into it. 
+To do that, you need to create your own Pimcore-Class (eg. Product) and import CoreShops-Product Class Definition into it (located within plugins/CoreShop/install) 
 
-1. Create your product pimcore class
-2. Create your custom product class which inherits from CoreShop\Model\Product. (eg. Website\Model\Product)
-3. Set the parent class of your WebsiteProduct to Website\Model\Product.
-4. Override the static variable $pimcoreClass to your new Pimcore-Class: 'Pimcore\\Model\\Object\\WebsiteProduct'
+1. Create your "Pimcore Class" called "Product"
+2. Create your custom Product class which inherits from CoreShop\Model\Product. (eg. Website\Model\Product)
+3. Set the parent class of your Pimcore Class to Website\Model\Product.
+4. Override the static variable $pimcoreClass to your new Class to: 'Pimcore\\Model\\Object\\Product'
 5. add a classmap/di for "CoreShop\Model\Product" to "Website\Model\Product"
 6. voila, CoreShop is now using your custom Product class.
 
-This procedure works for all CoreShop Pimcore Classes and Field-Collections.
+This procedure works for all CoreShop Pimcore Classes, Field-Collections and Objectbricks.
 
 **Example:**
 
