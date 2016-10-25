@@ -1,1 +1,0 @@
-![Products Report](https://raw.githubusercontent.com/coreshop/CoreShop/master/docs/img/reports/products.png)
