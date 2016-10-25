@@ -1,1 +1,0 @@
-![Categories Report](https://raw.githubusercontent.com/coreshop/CoreShop/master/docs/img/reports/categories.png)
