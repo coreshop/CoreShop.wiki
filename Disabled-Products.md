@@ -1,1 +1,0 @@
-![Disabled Products](https://raw.githubusercontent.com/coreshop/CoreShop/master/docs/img/monitoring/disabled-products.png)
