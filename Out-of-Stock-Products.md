@@ -1,1 +1,0 @@
-![Out of Stock Products](https://raw.githubusercontent.com/coreshop/CoreShop/master/docs/img/monitoring/out-of-stock-products.png)
