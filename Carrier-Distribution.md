@@ -1,1 +1,0 @@
-![Carrier Distribution](https://raw.githubusercontent.com/coreshop/CoreShop/master/docs/img/reports/carriers.png)
